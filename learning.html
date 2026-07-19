@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>👥 People Counter</title>
+    <link rel="stylesheet" href="learning.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>👥 <span>People</span> Counter</h1>
+        <h2 id="pplcounter">0</h2>
+
+        <div class="btn-group">
+            <button id="increment-btn" onclick="increment()">
+                <span class="emoji-icon">➕</span> Increment
+            </button>
+            <button id="save-btn" onclick="save()">
+                <span class="emoji-icon">💾</span> Save
+            </button>
+            <button id="reset-btn" onclick="reset()">
+                <span class="emoji-icon">🔄</span> Reset
+            </button>
+        </div>
+
+        <p id="save-el">📋 Previous entries: <span id="entries-list">None</span></p>
+    </div>
+
+    <script src="countingppl.js"></script>
+</body>
+</html>
